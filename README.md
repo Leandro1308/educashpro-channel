@@ -4,9 +4,9 @@ Publicador independente e sem servidor para o Canal Oficial do EduCashPro.
 
 ## Como funciona
 
-- 1 publicação por dia.
+- Publicações automáticas desativadas em 29/12/2026.
 - 90 publicações prontas, de 04/10/2026 a 01/01/2027.
-- GitHub Actions executa diariamente às 08:05 no fuso America/Belem (UTC-3).
+- O GitHub Actions não executa mais o envio agendado; a execução manual permanece disponível.
 - A publicação é enviada diretamente pela Telegram Bot API.
 - Não usa Render, MongoDB, Redis nem API da OpenAI.
 - `published.json` registra as mensagens já enviadas para evitar republicação.
@@ -24,8 +24,7 @@ O token nunca deve ser colocado em arquivo público.
 
 ## Publicação
 
-O workflow `.github/workflows/publish.yml` roda automaticamente uma vez ao dia.
-Também pode ser executado manualmente pela aba **Actions**, com `dry_run=true`, para pré-visualizar uma data sem publicar.
+O workflow `.github/workflows/publish.yml` não possui mais gatilho de agendamento. Pode ser executado somente manualmente pela aba **Actions**, com `dry_run=true` por padrão, para pré-visualizar uma data sem publicar.
 
 ## Conteúdo
 
@@ -40,8 +39,7 @@ O script recompõe e valida o conjunto antes de cada execução.
 
 ## Período
 
-Primeiro post automático: **04/10/2026**  
-Último post da sequência: **01/01/2027**
+Calendário original: **04/10/2026 a 01/01/2027**. O envio automático foi cancelado em **29/12/2026**; os textos e registros existentes foram preservados.
 
 ## Custos
 
